@@ -4,7 +4,7 @@
   "description": "Movie app using OMDB API",
   "main": "server.js",
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "node init && nodemon server.js"
   },
   "author": "Shoaib",
   "license": "ISC",
